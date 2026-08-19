@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog</title>
+    <style>
+        header {
+            background-color: #183C63;
+            color: #FFFFFF;
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 16px;
+        }
+
+        main {
+            background-color: #FFFFFF;
+            color: #183C63;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 16px;
+        }
+        article{
+            display: flex;
+        }
+
+        img {
+            width: 80px;
+            height: 80px;
+        }
+
+        .artigo-autor {
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Meu blog tech</h1>
+        <p>Vou compartilhar conhecimentos sobre venda de carros</p>
+    </header>
+    <main>
+        <article>
+            <img src="imagem-blog.png"
+                alt="
+            <div>
+                <h2>Meu primeiro post</h2>
+                <p class="artigo-autor">Por: Dhionatan</p>
+                <p>Boas-vindas ao meu novo blog! Aqui vou compartilhar dicas de venda de carros!</p>
+                <button>❤️ <span>0</span></button>
+                <button>👍 <span>0</span></button>
+            </div>
+        </article>
+        <article>
+            <img src="imagem-blog.png"
+                alt="Logotipo conceitual de tecnologia e educação: um livro aberto de onde emerge um cérebro digital brilhante, cercado por ícones de Wi-Fi, circuitos e lâmpada de ideia. Cores em tons de azul e branco.">
+            <div>
+                <h2>Meu segundo post</h2>
+                <p class="artigo-autor">Por: Dhionatan</p>
+                <p>Boas-vindas ao meu novo blog!É Mais do que chaves na mão, entregando novos começos! 🔑🚗O Seu Carlos passou meses pesquisando o carro ideal para a rotina da família dele aqui em Guarapuava. Ele precisava de espaço, segurança e economia para o dia a dia e viagens de fim de semana.Depois de conversar com a nossa equipe, ele encontrou o SUV perfeito. Ver a alegria de quem confia no nosso trabalho é o que nos move todos os dias!E você? Vai continuar adiando o sonho do carro novo ou vai dar o primeiro passo hoje mesmo?👉 Clique no link da bio ou mande 'EU QUERO' nos comentários que te enviamos o estoque completo."</p>
+                <button>❤️ <span>0</span></button>
+                <button>👍 <span>0</span></button>
+            </div>
+        </article>
+    </main>
+</body>
+<script>
+    const botoes = document.querySelectorAll("button");
+
+    botoes.forEach(function (botao) {
+        let curtiu = false;
+        botao.addEventListener("click", botaoClicado);
+        function botaoClicado() {
+            console.log("fui clicado");
+            let texto = botao.querySelector("span");
+            if (curtiu === false){
+                texto.textContent++;
+                curtiu = true;
+            } else{
+                texto.textContent--;
+                curtiu = false;
+            }
+        }
+    })
+
+
+</script>
+
+</html>
